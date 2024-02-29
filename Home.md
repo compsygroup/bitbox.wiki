@@ -7,12 +7,26 @@ Bitbox is an easy-to-use computational toolbox to fill the gap between engineeri
 The toolbox has been last updated on X/X/XX. As of that date, the toolbox provides the following functionality for quantifying numerous aspects of facial and bodily behavior. We are continuously updating and expanding the functionalities. 
 
 
-| Level of Analysis | Modality | Function| Available | Tested | Published |
-| --- | --- | --- | --- | --- | --- |
-| Detection| Face | Face | :heavy_check_mark: | :heavy_check_mark: |  |
-| Detection| Face | Landmarks| :heavy_check_mark: | :heavy_check_mark: |  |
-| Detection| Face | Pose and identity normalized landmarks| :heavy_check_mark: | :heavy_check_mark: |  |
-| Detection| Body | Joints | :construction: | :x: |  |
+| Level of Analysis | Modality   | Function                                  | Available          | Tested             | Published          |
+|-------------------|------------|-------------------------------------------|--------------------|--------------------|---------------------|
+| Detection         | Face       | Face                                      | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Detection         | Face       | Landmarks                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Detection         | Face       | Pose and identity normalized landmarks   | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Detection         | Body       | Joints                                    | :construction:     | :x:                |                     |
+| Kinematics        | Face/Body  | Spatial extent                            | :x:                |                    |                     |
+| Kinematics        | Face/Body  | Speed                                     | :x:                |                    |                     |
+| Kinematics        | Face/Body  | Smoothness                                | :x:                |                    |                     |
+| Expressions       | Face/Body  | Symmetry                                  | :x:                |                    |                     |
+| Expressions       | Face/Body  | Expressivity                              | :x:                |                    |                     |
+| Expressions       | Face/Body  | Diversity                                 | :x:                |                    |                     |
+| Expressions       | Face       | Arousal                                   | :x:                | :x:                |                     |
+| Expressions       | Face       | Valence                                   | :x:                | :x:                |                     |
+| Expressions       | Face       | Temporal phases                           | :x:                | :x:                |                     |
+| Expressions       | Face       | Expressive movements                      | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Expressions       | Face       | Localized expressive units                | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Coordination      | Face/Body  | Intra-personal coordination               | :heavy_check_mark: |                    |                     |
+| Coordination      | Face/Body  | Inter-personal coordination               | :heavy_check_mark: |                    |                     |
+
 
 # Team
 Bitbox is being developed at Children’s Hospital Philadelphia and the University of Pennsylvania. The core development team of Bitbox consists of computational scientists and engineers who develop computational algorithms, software developers who implement, document, and test those algorithms, and psychologists and behavioral scientists who help design and test the toolbox.
