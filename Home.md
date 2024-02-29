@@ -4,6 +4,15 @@ Behavioral Imaging Toolbox (Bitbox) is a free and open-source Python library inc
 Bitbox is an easy-to-use computational toolbox to fill the gap between engineering advances in AI, computer vision, and machine learning, and their accessibility for quantifying nonverbal human behavior. While numerous successful computational approaches for quantifying human behavior from videos exist, their use is nearly always restricted to specialized engineers, rendering computational behavior analysis out of reach for those most interested in studying human behavior— behavioral, social, and medical scientists. The main goal of Bitbox is to provide computational tools that researchers with no engineering background can easily and reliably deploy and interpret, in order to democratize computational behavior analysis and significantly advance science in this area. The sophisticated design of Bitbox, as well as its state-of-the-art algorithms, make it a valuable tool for engineers and computer vision researchers as well. Moreover, its modular architecture makes it easy for developers to contribute their algorithms. 
 
 # Provided Functionality
+
+| Level of Analysis | Modality | Function| Available | Tested | Published |
+| --- | --- | --- | --- | --- | --- |
+| Detection| Face | Face | :heavy_check_mark: | :heavy_check_mark: |  |
+| Detection| Face | Landmarks| :heavy_check_mark: | :heavy_check_mark: |  |
+| Detection| Face | Pose and identity normalized landmarks| :heavy_check_mark: | :heavy_check_mark: |  |
+| Detection| Body | Joints | :construction: | :x: |  |
+
+
 The toolbox has been last updated on X/X/XX. As of that date, the toolbox provides the following functionality for quantifying numerous aspects of facial and bodily behavior. We are continuously updating and expanding the functionalities. 
 
 
