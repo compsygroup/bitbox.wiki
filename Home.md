@@ -13,12 +13,12 @@ The toolbox has been last updated on X/X/XX. As of that date, the toolbox provid
 | Detection         | Face       | Landmarks                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Face       | Pose and identity normalized landmarks   | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Body       | Joints                                    | :construction:     | :x:                |                     |
-| Kinematics        | Face/Body  | Spatial extent                            | :x:                |                    |                     |
-| Kinematics        | Face/Body  | Speed                                     | :x:                |                    |                     |
-| Kinematics        | Face/Body  | Smoothness                                | :x:                |                    |                     |
-| Expressions       | Face/Body  | Symmetry                                  | :x:                |                    |                     |
-| Expressions       | Face/Body  | Expressivity                              | :x:                |                    |                     |
-| Expressions       | Face/Body  | Diversity                                 | :x:                |                    |                     |
+| Kinematics        | Face/Body  | Spatial extent                            | :construction:     |                    |                     |
+| Kinematics        | Face/Body  | Speed                                     | :construction:     |                    |                       |
+| Kinematics        | Face/Body  | Smoothness                                | :construction:     |                    |                      |
+| Expressions       | Face/Body  | Symmetry                                  | :construction:     |                    |                       |
+| Expressions       | Face/Body  | Expressivity                              | :construction:     |                    |                       |
+| Expressions       | Face/Body  | Diversity                                 | :construction:     |                    |                       |
 | Expressions       | Face       | Arousal                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Valence                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Temporal phases                           | :x:                | :x:                |                     |
