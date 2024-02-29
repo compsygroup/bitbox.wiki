@@ -33,8 +33,8 @@ The toolbox has been last updated on X/X/XX. As of that date, the toolbox provid
 | Expressions       | Face       | Temporal phases                           | :x:                | :x:                |                     |
 | Expressions       | Face       | Expressive movements                      | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Expressions       | Face       | Localized expressive units                | :heavy_check_mark: | :heavy_check_mark: |                     |
-| Coordination      | Face/Body  | Intra-personal coordination               | :heavy_check_mark: |                    |                     |
-| Coordination      | Face/Body  | Inter-personal coordination               | :heavy_check_mark: |                    |                     |
+| Coordination      | Face/Body  | Intra-personal coordination               | :construction:     | :heavy_check_mark: |                     |
+| Coordination      | Face/Body  | Inter-personal coordination               | :construction:     | :heavy_check_mark: |                     |
 
 
 # Team
