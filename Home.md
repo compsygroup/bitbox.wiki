@@ -5,12 +5,6 @@ Bitbox is an easy-to-use computational toolbox to fill the gap between engineeri
 
 # Provided Functionality
 
-| Level of Analysis | Modality | Function| Available | Tested | Published |
-| --- | --- | --- | --- | --- | --- |
-| Detection| Face | Face | :heavy_check_mark: | :heavy_check_mark: |  |
-| Detection| Face | Landmarks| :heavy_check_mark: | :heavy_check_mark: |  |
-| Detection| Face | Pose and identity normalized landmarks| :heavy_check_mark: | :heavy_check_mark: |  |
-| Detection| Body | Joints | :construction: | :x: |  |
 
 
 The toolbox has been last updated on X/X/XX. As of that date, the toolbox provides the following functionality for quantifying numerous aspects of facial and bodily behavior. We are continuously updating and expanding the functionalities. 
