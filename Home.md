@@ -32,7 +32,7 @@ The toolbox has been last updated on X/X/XX. As of that date, the toolbox provid
 
 
 # Team
-Bitbox is being developed at Children’s Hospital Philadelphia and the University of Pennsylvania. The core development team of Bitbox consists of computational scientists and engineers who develop computational algorithms, software developers who implement, document, and test those algorithms, and psychologists and behavioral scientists who help design and test the toolbox.
+Bitbox is being developed at Children’s Hospital Philadelphia and the University of Pennsylvania. The core development team consists of computational scientists and engineers, psychologists and behavioral scientists, and software developers, who design, develop, implement, test, and document all tools in collaboration.
 
 # Funding
 The development of Bitbox is supported by the National Institutes of Health (NIH) Office of the Director (OD) and by the 
