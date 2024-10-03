@@ -15,13 +15,13 @@ The toolbox has been last updated on X/X/XX. As of that date, the toolbox provid
 | Detection         | Face       | Face                                      | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Face       | Landmarks                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Face       | Pose and identity normalized landmarks    | :heavy_check_mark: | :heavy_check_mark: |                     |
-| Detection         | Body       | Joints                                    | :construction:     | :x:                |                     |
+| Detection         | Body       | Joints                                    | :construction:     | :heavy_check_mark: |                     |
 | Kinematics        | Face/Body  | Spatial extent                            | :construction:     | :x:                |                     |
 | Kinematics        | Face/Body  | Speed                                     | :construction:     | :x:                |                     |
 | Kinematics        | Face/Body  | Smoothness                                | :construction:     | :x:                |                     |
-| Expressions       | Face/Body  | Symmetry                                  | :heavy_check_mark: | :x:                |                     |
-| Expressions       | Face/Body  | Expressivity                              | :heavy_check_mark: | :x:                |                     |
-| Expressions       | Face/Body  | Diversity                                 | :heavy_check_mark: | :x:                |                     |
+| Expressions       | Face/Body  | Symmetry                                  | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Expressions       | Face/Body  | Expressivity                              | :heavy_check_mark: | :construction:     |                     |
+| Expressions       | Face/Body  | Diversity                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Expressions       | Face       | Arousal                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Valence                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Temporal phases                           | :x:                | :x:                |                     |
