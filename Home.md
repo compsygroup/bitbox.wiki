@@ -16,19 +16,19 @@ The toolbox has been last updated on X/X/XX. As of that date, the toolbox provid
 | Detection         | Face       | Landmarks                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Face       | Pose and identity normalized landmarks    | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Body       | Joints                                    | :construction:     | :x:                |                     |
-| Kinematics        | Face/Body  | Spatial extent                            | :construction:     | :x:                |                      |
-| Kinematics        | Face/Body  | Speed                                     | :construction:     | :x:                |                       |
-| Kinematics        | Face/Body  | Smoothness                                | :construction:     | :x:                |                       |
-| Expressions       | Face/Body  | Symmetry                                  | :construction:     | :x:                |                       |
-| Expressions       | Face/Body  | Expressivity                              | :construction:     | :x:                |                        |
-| Expressions       | Face/Body  | Diversity                                 | :construction:     | :x:                |                       |
+| Kinematics        | Face/Body  | Spatial extent                            | :construction:     | :x:                |                     |
+| Kinematics        | Face/Body  | Speed                                     | :construction:     | :x:                |                     |
+| Kinematics        | Face/Body  | Smoothness                                | :construction:     | :x:                |                     |
+| Expressions       | Face/Body  | Symmetry                                  | :heavy_check_mark: | :x:                |                     |
+| Expressions       | Face/Body  | Expressivity                              | :heavy_check_mark: | :x:                |                     |
+| Expressions       | Face/Body  | Diversity                                 | :heavy_check_mark: | :x:                |                     |
 | Expressions       | Face       | Arousal                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Valence                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Temporal phases                           | :x:                | :x:                |                     |
 | Expressions       | Face       | Expressive movements                      | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Expressions       | Face       | Localized expressive units                | :heavy_check_mark: | :heavy_check_mark: |                     |
-| Coordination      | Face/Body  | Intra-personal coordination               | :construction:     | :heavy_check_mark: |                     |
-| Coordination      | Face/Body  | Inter-personal coordination               | :construction:     | :heavy_check_mark: |                     |
+| Coordination      | Face/Body  | Intra-personal coordination               | :heavy_check_mark: | :heavy_check_mark: |                     |
+| Coordination      | Face/Body  | Inter-personal imitation                  | :heavy_check_mark: | :heavy_check_mark: |                     |
 
 
 # Team
