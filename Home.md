@@ -15,7 +15,7 @@ The toolbox has been last updated on X/X/XX. As of that date, the toolbox provid
 | Detection         | Face       | Face                                      | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Face       | Landmarks                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Detection         | Face       | Pose and identity normalized landmarks    | :heavy_check_mark: | :heavy_check_mark: |                     |
-| Detection         | Body       | Joints                                    | :construction:     | :heavy_check_mark: |                     |
+| Detection         | Body       | Joints                                    | :construction:     | :construction:     |                     |
 | Kinematics        | Face/Body  | Spatial extent                            | :construction:     | :x:                |                     |
 | Kinematics        | Face/Body  | Speed                                     | :construction:     | :x:                |                     |
 | Kinematics        | Face/Body  | Smoothness                                | :construction:     | :x:                |                     |
