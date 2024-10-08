@@ -22,8 +22,6 @@ The toolbox provides the following functionality for quantifying numerous aspect
 | Expressions       | Face/Body  | Symmetry                                  | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Expressions       | Face/Body  | Expressivity                              | :heavy_check_mark: | :construction:     |                     |
 | Expressions       | Face/Body  | Diversity                                 | :heavy_check_mark: | :heavy_check_mark: |                     |
-| Expressions       | Face       | Arousal                                   | :x:                | :x:                |                     |
-| Expressions       | Face       | Valence                                   | :x:                | :x:                |                     |
 | Expressions       | Face       | Temporal phases                           | :x:                | :x:                |                     |
 | Expressions       | Face       | Expressive movements                      | :heavy_check_mark: | :heavy_check_mark: |                     |
 | Expressions       | Face       | Localized expressive units                | :heavy_check_mark: | :heavy_check_mark: |                     |
